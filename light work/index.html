@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Favorite Animal</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffecd2, );
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    img {
+      width: 300px;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.1);
+    }
+
+    p {
+      font-size: 18px;
+      width: 70%;
+      margin: 20px auto;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      background-color: orange;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(0); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Favorite Animal: The Tiger</h1>
+
+  <img id="tigerImage" src="https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg" alt="Tiger">
+
+  <p id="description">
+    Tigers are my favorite animal because they are powerful, beautiful, and smart. 
+    They are excellent hunters and symbolize strength and confidence.
+  </p>
+
+  <button onclick="changeFact()">Click for a Fun Fact</button>
+
+  <script>
+    function changeFact() {
+      document.getElementById("description").innerText =
+        "Fun Fact: Tigers have striped skin, not just striped fur and every pattern is unique!";
+      alert("Tigers are awesome!!!!!");
+    }
+  </script>
+
+</body>
+</html>
